@@ -55,8 +55,8 @@ Chaque module est déployé automatiquement sur le serveur à chaque `push` (Git
 
 | Projet | Description | Stack |
 |---|---|---|
-| **[sakalavatours](https://github.com/Gitjaphet/sakalavatours)** | Plateforme de réservation d'excursions à Madagascar, back-office multilingue | Next.js 16 · FastAPI · PostgreSQL |
-| **Art-Jatie Boutique** *(privé)* | E-commerce d'artisanat crochet malgache avec agent IA conversationnel, point de vente et paiement Mobile Money | Next.js · FastAPI · pgvector · Docker |
+| **[HanYu](https://github.com/Gitjaphet/HanYu)** | Plateforme d'apprentissage ludique et interactive pour maîtriser le chinois mandarin (HSK) | Next.js · TypeScript · Tailwind · Docker |
+| **[Art-Jatie Boutique](https://github.com/Gitjaphet/Art-Jatie-Boutique)** | E-commerce d'artisanat crochet malgache avec agent IA conversationnel, point de vente et paiement Mobile Money | Next.js · FastAPI · pgvector · Docker |
 | **Domaine des Mascareignes** *(privé)* | Site de l'hôtel avec espace d'administration complet | Next.js · FastAPI · Docker |
 | **[seo-keywords-madagascar](https://github.com/Gitjaphet/seo-keywords-madagascar)** | Pipeline open source de mots-clés SEO multilingues pour le tourisme à Madagascar | Python |
 | **[Budgy](https://github.com/Gitjaphet/Budgy)** | SaaS multi-tenant de gestion de dépenses personnelles | Django · PostgreSQL · Docker |
